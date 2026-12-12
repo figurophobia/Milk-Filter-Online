@@ -181,12 +181,12 @@ Tracked with privacy-friendly, cookieless analytics ([GoatCounter](https://www.g
 Since tracking started (July 18, 2026):
 
 <!-- STATS:START -->
-* **1054** pageviews
-* **485** images exported (saved or copied to clipboard)
-  * Pixel Art filter: 301 saved · 76 copied
-  * Milk filter: 86 saved · 22 copied
+* **1076** pageviews
+* **501** images exported (saved or copied to clipboard)
+  * Pixel Art filter: 311 saved · 79 copied
+  * Milk filter: 88 saved · 23 copied
 
-*(last updated: 2026-12-08 17:29 UTC)*
+*(last updated: 2026-12-12 21:21 UTC)*
 <!-- STATS:END -->
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
